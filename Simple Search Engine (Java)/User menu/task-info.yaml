@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: src/search/Main.java
+    visible: true
+    learner_created: false
+  - name: test/SimpleSearchEngineTest.java
+    visible: true
+    learner_created: false
+  - name: src/search/SearchEngine.java
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/66/stages/356/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 20 Dec 2026 00:11:39 UTC"
+record: -1
